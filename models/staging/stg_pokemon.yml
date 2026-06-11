@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: stg_pokemon
+    description: Cleaned Pokemon staging model
+
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+
+      - name: pokemon_name
+        tests:
+          - not_null
+
+      - name: type_1
+        tests:
+          - not_null
+
+      - name: height
+        tests:
+          - not_null
+
+      - name: weight
+        tests:
+          - not_null

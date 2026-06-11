@@ -1,0 +1,6 @@
+id,name,type_1,type_2,height,weight
+1,Bulbasaur,Grass,Poison,0.7,6.9
+4,Charmander,Fire,,0.6,8.5
+7,Squirtle,Water,,0.5,9.0
+25,Pikachu,Electric,,0.4,6.0
+150,Mewtwo,Psychic,,2.0,122.0
